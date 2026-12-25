@@ -12,9 +12,18 @@ window.CONFIG_MARCA = {
   },
   productos: [
     {
+      id: "aire-acondicionado-tcl-inverter-12000",
+      categoria: "Climatización",
+      etiqueta: "Top #1 Verano 2026 · Tienda Oficial",
+      titulo: "Aire Acondicionado Inverter TCL SaveIN 12.000 BTU WiFi",
+      resumen: "Tienda Oficial TCL en Mercado Libre · +1.000 vendidos · 4.9★ · 42% OFF y 12 cuotas sin interés. Inverter + control WiFi desde el celular.",
+      rangoPrecio: "$289.990 CLP (42% OFF · 12 cuotas sin interés de $24.166)",
+      urlAfiliado: "https://meli.la/1MFYTBB"
+    },
+    {
       id: "cojin-lectura-cama",
       categoria: "Descanso y Hogar",
-      etiqueta: "Top #1 Prioritario",
+      etiqueta: "Recomendado Descanso",
       titulo: "Cojín Respaldo de Cama con Apoyabrazos y Bolsillo Lateral",
       resumen: "Soporte lumbar ergonómico ideal para leer, ver TV o usar notebook en cama sin dolor de espalda.",
       rangoPrecio: "$29.990 – $49.990 CLP",
