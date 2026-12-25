@@ -1,14 +1,14 @@
 // CAMBIA EL NOMBRE DE TU MARCA O EMPRESA EN ESTAS 3 LÍNEAS CUANDO QUIERAS:
 window.CONFIG_MARCA = {
-  nombreMarca: "Vane Recomienda Chile",
-  usuarioRedes: "@vanerecomiendacl",
+  nombreMarca: "Vanessa Recomienda Chile",
+  usuarioRedes: "@vanessahoyrecomienda",
   eslogan: "Selección real de productos virales y mejor evaluados en Mercado Libre Chile",
   avisoSernac: "#Publicidad · Enlaces oficiales del Programa de Afiliados de Mercado Libre Chile. Este sitio no vende, cobra ni despacha directamente: toda compra, boleta, envío y garantía legal (Ley N° 19.496) es responsabilidad exclusiva del vendedor verificado dentro de Mercado Libre.",
   redes: {
-    instagram: "https://www.instagram.com/vanerecomiendacl",
-    facebook: "https://www.facebook.com/vanerecomiendacl",
-    tiktok: "https://www.tiktok.com/@vanerecomiendacl",
-    youtube: "https://www.youtube.com/@vanerecomiendacl"
+    instagram: "https://www.instagram.com/vanessahoyrecomienda/",
+    facebook: "https://www.facebook.com/profile.php?id=61597971500205",
+    tiktok: "https://www.tiktok.com/@vanessa.recomiend",
+    youtube: "https://www.youtube.com/@ChileSupermercado"
   },
   productos: [
     {
