@@ -12,6 +12,15 @@ window.CONFIG_MARCA = {
   },
   productos: [
     {
+      id: "arenero-inteligente-keru-wifi-72l",
+      categoria: "Mascotas Inteligentes",
+      etiqueta: "Nuevo Viral #1 · Tienda Oficial KERU",
+      titulo: "Arenero Inteligente Automático Gatos KERU Wi-Fi + App (72 L)",
+      resumen: "Tienda Oficial KERU · +100 vendidos · 4.9★ · Autolimpiante silencioso, App Wi-Fi (peso y frecuencia), cubeta 72 L (gatos 1–12 kg), cajón sellado 7 L anti-olor, bolsas, alfombrilla y sello SUBTEL 220V. Código ML: BZW6QP-ZGN6.",
+      rangoPrecio: "$194.990 CLP (44% OFF · antes $349.990 · 12 cuotas sin interés de $16.249)",
+      urlAfiliado: "https://meli.la/2Syz2WE"
+    },
+    {
       id: "aire-acondicionado-tcl-inverter-12000",
       categoria: "Climatización",
       etiqueta: "Top #1 Verano 2026 · Tienda Oficial",
